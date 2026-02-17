@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h2>Welcome to World Cup Database App</h2>
+<p>If you wish to reset the table press on the reset button. If this is the first time you're running this page, you MUST use reset</p>
+<button id="resetDemotable"> reset </button> <br>
+<!-- A placeholder to display messages related to the reset operation. -->
+<div id="resetResultMsg"></div>
+
+<br><hr><br> <!-- ========================================================================= -->
+<label>Functionality explanation for Aggregation and Division</label>
+<label>Aggregation with GROUP BY: In the first section of the Aggregation page, by clicking the button, you can
+group players by country that they belong to and sum their total passes that they made in the games</label>
+<label>Aggregation with HAVING: In the second section of the Aggregation page, by clicking the button, you can
+    group players by country that they belong to and sum their total passes that they made in the games with the
+constraint of only including the group with more than 30 passes</label>
+<label>Nested Aggregation with GROUP BY: In the third section of the Aggregation page, by clicking the button, you can
+fund out how many matches each team has played</label>
+<label>Division: In the division page, you can find all teams that have every sponsor from the sponsor table</label>
+<nav>
+    <a href="./index.html">Home</a>
+    <a href="./insert.html">Insert</a>
+    <a href="./delete.html">Delete</a>
+    <a href="./update.html">Update</a>
+    <a href="./selectionJoin.html">SJ</a>
+    <a href="./projection.html">Projection</a>
+    <a href="./aggregation.html">Aggregation</a>
+    <a href="./division.html">Division</a>
+    <a href="./display.html">Display</a>
+</nav>
+<script src="scripts.js"></script>
+</body>
+</html>
